@@ -4,6 +4,7 @@
 
 # Status
 * Connects with a Move Hub (the LED changes and stays blue).
-* The Scratch interface loads, but "Scratch lost connection to LEGO BOOST." is displayed immediately.
+* The Scratch editor loads, and stays connected.
+* The commands are sent to the device, but they have no effect.
 * Reconnection doesn't work.
 
